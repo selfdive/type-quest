@@ -1,5 +1,5 @@
 const PREFIX='typequest:'+self.registration.scope+':';
-const CACHE=PREFIX+'1.3.2';
+const CACHE=PREFIX+'1.4';
 const ROOT=new URL('./',self.location.href).href;
 const FILES=['index.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png','about.html','privacy.html','ogp.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(f=>new Request(new URL(f,ROOT),{cache:'reload'}))))));
