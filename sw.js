@@ -1,4 +1,4 @@
-const VERSION='1.5';
+const VERSION='1.5.1';
 const PREFIX='typequest:'+self.registration.scope+':';
 const CACHE=PREFIX+VERSION;
 const ROOT=new URL('./',self.location.href).href;
